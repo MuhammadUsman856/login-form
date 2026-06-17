@@ -66,3 +66,79 @@ Currently Learning:
 ## 📄 License
 
 This project is created for educational and learning purposes.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login Form</title>
+     <style>
+        
+        button {
+            align-self: center;
+            width: 100%;
+            padding: 5px 10px;
+            font-size: 16px;
+            background-color: #38963c;
+            color: white;
+            border: black solid 2px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+
+        ::backdrop {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .loginform {
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            border: black solid 2px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+        }
+        input {
+            width: 250px;
+            padding: 8px;
+        }
+        body {
+            background-color:#d8e8d8;
+            margin: 0;                                          
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loginform">
+
+
+        <form action="">
+            <h1>Login Form</h1>
+            <label for="username" >Username:</label>
+            <input type="text" id="username" name="username"placeholder="Enter your username" required><br><br>
+
+            <label for="password" >Password:</label>
+            <input type="password" id="password" name="password"placeholder="Enter password" required>
+            
+            <br><br>
+            <a href="#">Forgot Password?</a>
+            <br><br>
+
+            <button>Login</button>
+        </form>
+
+    
+        
+
+    </div>
+</body>
+</html>
